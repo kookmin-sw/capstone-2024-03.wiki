@@ -1,5 +1,5 @@
 * [Prerequisites](prerequisites)
 
-* [Start an Server Container](start-server-container)
+* [Start an ADB Server](start-adb-server)
 
 * [Start an Studio Client](start-studio-client)
