@@ -6,6 +6,7 @@
     1. **[Start an ADB Server](start-adb-server)**
     1. **[Start an Studio Client](start-studio-client)**
 1. **[Architecture](architecture)**
+1. **[API Specification](api-specification)**
 
 ---
 
