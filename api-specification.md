@@ -50,3 +50,11 @@ None
 
 None
 
+## Get Tasks
+
+<summary><code>GET</code> <code><b>/tasks</b></code> </summary>
+
+### Parameters
+
+None
+
