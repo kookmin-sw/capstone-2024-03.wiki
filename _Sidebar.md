@@ -8,6 +8,7 @@
 1. **[Architecture](architecture)**
 1. **[API Specification](api-specification)**
 1. **[Related Library](related_library)**
+1. **[Troubleshooting](troubleshooting)**
 
 ---
 
