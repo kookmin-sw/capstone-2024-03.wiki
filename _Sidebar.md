@@ -7,6 +7,7 @@
     1. **[Start an Studio Client](start-studio-client)**
 1. **[Architecture](architecture)**
 1. **[API Specification](api-specification)**
+1. **[Related Library](related_library)**
 
 ---
 
