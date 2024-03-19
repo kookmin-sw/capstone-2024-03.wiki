@@ -1,6 +1,6 @@
 # API Specification
 
-> 03.12 기준 스크롤 기능만 구현한 상태의 문서입니다.
+> 03.19 기준 싱글 터치까지 구현한 상태의 문서입니다.
 
 ## scroll up Operator
 
