@@ -50,6 +50,18 @@
 | task_id| json      | 고유한 작업 아이디 |
 | time   | json      | 작업 횟수       |
 | key_event | json      | 사전 정의된 키 이벤트 |
+
+## Iteration Operator
+
+<summary><code>POST</code> <code><b>/iteration </b></code> </summary>
+
+### Parameters
+
+| name   | data type | description   |
+|--------|-----------|---------------|
+| task_id| json      | 고유한 작업 아이디 |
+| time   | json      | 작업 횟수       |
+| functions | json      | task 정의 리스트 |
   
 
 ## Screen Capture
