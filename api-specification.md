@@ -1,6 +1,6 @@
 # API Specification
 
-> 03.19 기준 다중 반복 오퍼레이터까지 구현한 상태의 문서입니다.
+> 03.21 기준 텍스트 입력 오퍼레이터까지 구현한 상태의 문서입니다.
 
 ## scroll up Operator
 
@@ -73,7 +73,36 @@
 |--------|-----------|---------------|
 | task_id| json      | 고유한 작업 아이디 |
 | time   | json      | 기다리는 시간      |
-  
+
+## Text input Operator
+
+<summary><code>POST</code> <code><b>/input_text </b></code> </summary>
+
+### Parameters
+
+| name   | data type | description   |
+|--------|-----------|---------------|
+| task_id| json      | 고유한 작업 아이디 |
+| input_text | json  | 입력 문구    |
+| time   | json      | 작업 횟수     |
+
+<summary><code>GET</code> <code><b>/install_keyboard </b></code> </summary>
+
+### Parameters
+
+None
+
+<summary><code>GET</code> <code><b>/reset_keyboard </b></code> </summary>
+
+### Parameters
+
+None
+
+<summary><code>GET</code> <code><b>/check_keyboard </b></code> </summary>
+
+### Parameters
+
+None
 
 ## Screen Capture
 
