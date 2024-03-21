@@ -1,6 +1,6 @@
 # API Specification
 
-> 03.21 기준 텍스트 입력 오퍼레이터까지 구현한 상태의 문서입니다.
+> 03.21 기준 스크린샷 오퍼레이터까지 구현한 상태의 문서입니다.
 
 ## scroll up Operator
 
@@ -111,6 +111,21 @@ None
 ### Parameters
 
 None
+
+<summary><code>GET</code> <code><b>/screen/download </b></code> </summary>
+
+### Parameters
+
+None
+
+<summary><code>POST</code> <code><b>/screen_capture </b></code> </summary>
+
+### Parameters
+
+| name   | data type | description   |
+|--------|-----------|---------------|
+| task_id| json      | 고유한 작업 아이디 |
+| time   | json      | 작업 횟수     |
 
 ## Run Tasks
 
