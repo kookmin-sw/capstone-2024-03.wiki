@@ -7,3 +7,9 @@ Client - ADB API [scheduler] - Phone
 ## used (hand-made) third-party package
 
 ![capstone_sub_package_uml drawio](https://github.com/kookmin-sw/capstone-2024-03/assets/12551635/c57a2e77-31f4-4a8c-9265-351c7aeba689)
+
+## used (hand-made) third-party Logger package
+
+![capstone_logger_uml drawio](https://github.com/kookmin-sw/capstone-2024-03/assets/12551635/4db3bdf4-4cf0-45aa-bd90-163456a70c97)
+
+![image](https://github.com/kookmin-sw/capstone-2024-03/assets/12551635/a22be2b9-ef47-48cb-acbe-f2e83230d5f3)
