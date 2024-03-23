@@ -7,3 +7,8 @@ or
 > lsof -i -P -n | grep uwsgi
 
 > kill -9 {pid}
+
+
+* input issue
+
+<img width="409" alt="스크린샷 2024-03-21 오후 5 56 05" src="https://github.com/kookmin-sw/capstone-2024-03/assets/12551635/0825b6b9-9884-4927-9727-5454289971da">
