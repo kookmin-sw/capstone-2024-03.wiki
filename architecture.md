@@ -17,4 +17,15 @@ Client - ADB API [scheduler] - Phone
 ## Client
 
 ```
+App
+│
+├── TaskList
+│
+├── FlowList
+│   ├── OptionInput
+│   └── IterationControl
+│
+├── ControlButtons
+│
+└── ScreenViewer
 ```
