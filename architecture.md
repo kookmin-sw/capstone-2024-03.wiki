@@ -13,3 +13,8 @@ Client - ADB API [scheduler] - Phone
 ![capstone_logger_uml drawio](https://github.com/kookmin-sw/capstone-2024-03/assets/12551635/4db3bdf4-4cf0-45aa-bd90-163456a70c97)
 
 ![image](https://github.com/kookmin-sw/capstone-2024-03/assets/12551635/a22be2b9-ef47-48cb-acbe-f2e83230d5f3)
+
+## Client
+
+```
+```
