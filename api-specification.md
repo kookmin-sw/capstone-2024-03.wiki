@@ -1,9 +1,6 @@
-# API Specification
-
-> 03.21 기준 스크린샷 오퍼레이터까지 구현한 상태의 문서입니다.
+# ADB API Specification
 
 ## scroll up Operator
-
 
 <summary><code>POST</code> <code><b>/scroll_up</b></code> </summary>
 
@@ -165,4 +162,34 @@ None
 ### Parameters
 
 None
+
+
+# Image API Specification
+
+## Template matching
+
+<summary><code>POST</code> <code><b>/template_matching </b></code> </summary>
+
+### Parameters
+
+| name   | data type | description   |
+|--------|-----------|---------------|
+| image | blob      | 안드로이드 화면 |
+| template   | blob      | 매칭할 이미지       |
+
+
+## extract texts
+
+<summary><code>POST</code> <code><b>/extract_texts </b></code> </summary>
+
+### Parameters
+
+| name   | data type | description   |
+|--------|-----------|---------------|
+| image | blob      | 안드로이드 화면 |
+| top_left_x   | int      | 좌측 상단 X 축 좌표 |
+| top_left_y   | int      | 좌측 상단 y 축 좌표 |
+| bottom_right_x   | int      | 우측 하단 X 축 좌표 |
+| bottom_right__y   | int      | 우측 하단 y 축 좌표 |
+
 
