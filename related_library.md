@@ -1,3 +1,5 @@
+> 해당 내용은 https://minwook-shin.github.io/capstone-2024-03-web/docs/internals/ 에서 관리되고 있습니다.
+
 # Related Library
 
 ## Python PYPI Release
@@ -18,3 +20,6 @@
 
 * flask-variable-manager: Flask 확장 어플리케이션으로 동작하는 변수 관리 프로젝트
     * https://pypi.org/project/flask-variable-manager/
+
+* notion-database : Notion 공식 API 기반 Python 3 패키지
+    * https://github.com/minwook-shin/notion-database/
