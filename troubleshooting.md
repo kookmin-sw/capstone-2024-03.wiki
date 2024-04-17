@@ -1,3 +1,5 @@
+> 최신 내용은 https://minwook-shin.github.io/capstone-2024-03-web/docs/getting-started/ 에서 관리되고 있습니다.
+
 * [0] probably another instance of uWSGI is running on the same address (0.0.0.0:80). 
 
 or
