@@ -1,3 +1,5 @@
+> 해당 내용은 https://minwook-shin.github.io/capstone-2024-03-web/docs/internals/architecture/ 에서 관리됩니다.
+
 # Architecture
 
 Client - ADB API [scheduler] - Phone 
