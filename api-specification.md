@@ -1,3 +1,11 @@
+> 안드로이드 API : https://minwook-shin.github.io/capstone-2024-03-web/adb_api/
+
+> 이미지 처리 API : https://minwook-shin.github.io/capstone-2024-03-web/image_api/
+
+> 변수 매니저 API : https://minwook-shin.github.io/capstone-2024-03-web/vm_api/
+
+> 위 사이트는 수동 입력이 아니므로 더욱 더 정확한 내용으로 구성되어 있습니다.
+
 # ADB API Specification
 
 ## scroll up Operator
