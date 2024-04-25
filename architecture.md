@@ -2,6 +2,13 @@
 
 # Architecture
 
+* 최신
+
+![capstone_2024_03 drawio](https://github.com/kookmin-sw/capstone-2024-03/assets/12551635/bf07fd75-5092-4cb8-94d5-3bb4038fb0fd)
+
+
+
+* 중간 발표 이전
 Client - ADB API [scheduler] - Phone 
 
 ![capstone_2024_03 drawio](https://github.com/kookmin-sw/capstone-2024-03/assets/12551635/5c7af0bd-e9f1-4203-836e-6a734b129133)
